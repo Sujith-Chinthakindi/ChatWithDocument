@@ -1,0 +1,29 @@
+# API Keys - NEVER upload to GitHub
+.env
+
+# Virtual Environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# -----------------------------------
+# Unnecessary Project/Tutorial Files
+# (Do not send to GitHub/Recruiters)
+# -----------------------------------
+deployment_guide.md
+codebase_explanation_and_interview_prep.md
+learning_tutorial.md
+resume_addition.md
+models.txt
+ProjectSteps.txt
